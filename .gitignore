@@ -1,0 +1,21 @@
+# The five Lake Raven modules are git submodules of this meta-repo (see .gitmodules).
+/TANF-app/
+
+# Local tool caches
+/.clj-kondo/
+/.cpcache/
+/.lsp/
+/node_modules/
+
+# Editor artifacts
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment
+.env
+.env.local
+
+# Emacs lock files
+.#*

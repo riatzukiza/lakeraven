@@ -1,0 +1,15 @@
+services:
+  vehu:
+    image: worldvista/vehu:latest
+    container_name: lakeraven-vehu
+    ports:
+      - "9430:9430"   # XWB RPC broker
+      - "8002:8001"   # VistALink (mapped away from host 8001 to avoid conflicts)
+      - "9081:9080"   # M Web Server
+    healthcheck:
+      test: ["CMD", "nc", "-z", "localhost", "9430"]
+      interval: 30s
+      timeout: 5s
+      retries: 10
+      start_period: 60s
+    restart: unless-stopped

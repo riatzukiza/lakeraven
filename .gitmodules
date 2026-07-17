@@ -1,0 +1,15 @@
+[submodule "corvid"]
+	path = corvid
+	url = git@github.com:lakeraven/corvid.git
+[submodule "rook"]
+	path = rook
+	url = git@github.com:lakeraven/rook.git
+[submodule "lakeraven-ehr"]
+	path = lakeraven-ehr
+	url = git@github.com:lakeraven/lakeraven-ehr.git
+[submodule "rpms-rpc"]
+	path = rpms-rpc
+	url = git@github.com:lakeraven/rpms-rpc.git
+[submodule "vista-rpc"]
+	path = vista-rpc
+	url = git@github.com:lakeraven/vista-rpc.git
