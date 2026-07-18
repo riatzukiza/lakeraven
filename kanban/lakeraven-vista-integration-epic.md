@@ -44,3 +44,6 @@ See `kanban/SPEC-ROADMAP.md` for full breakdown, acceptance criteria, and risks.
 
 ---
 Status checkpoint (2026-07-17, ultra-code workflow): all agent-doable work complete. Phases 1–6 cards are done/completed except two maintainer-gated items: (1) vista-rpc PR #1 still OPEN awaiting maintainer merge (lakeraven-vista-pr1-review, in review — skeptic-verified legitimately blocked); (2) gem publication (lakeraven-vista-publish-vista-rpc-gem, blocked — release prep done this turn, see that card). "Unresolved" items remain maintainer decisions: priority order, live Hakeem instance access. KIDS question resolved: NOT NEEDED (docs/research/kids-package-decision.md). Epic stays accepted pending maintainer merge/publish and priority call.
+
+---
+PRs opened (2026-07-17): lakeraven/vista-rpc#2 (stacked on #1), lakeraven/rpms-rpc#168, lakeraven/lakeraven-ehr#391. rook scaffold already on upstream main — no PR needed; corvid clean. Root meta-package created: github.com/riatzukiza/lakeraven (five modules as submodules pinned at the vista-support slice).

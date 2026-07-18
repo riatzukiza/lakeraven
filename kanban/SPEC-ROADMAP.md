@@ -167,6 +167,31 @@ These three tasks are tracked as kanban cards in `kanban/`.
 - **Adoption**: 3+ production VistA sites; 100+ GitHub stars; 10+ external contributors.
 - **Strategic**: Active VA technical dialogue; USTDA-facilitated Jordan discussions; published VistA modernization case study.
 
+## Gap Coverage (2026-07-17 audit)
+
+Board audit of `docs/inbox/VistA Integration Roadmap for Lakeraven EHR.md`
+after the first board completion. Every roadmap item now traces to a card:
+
+| Roadmap item | Card |
+|---|---|
+| Phase 2 ORWDX orders | `lakeraven-vista-map-orwdx-orders` |
+| Phase 2 ORWDBA discharge summaries | `lakeraven-vista-map-orwdba-discharge` |
+| Phase 2 PXRM clinical reminders | `lakeraven-vista-map-pxrm-reminders` |
+| Phase 2/3 ORWRA radiology verification + imaging adapter | `lakeraven-vista-radiology-verification` |
+| Phase 3 MedicationStatement adapter | `lakeraven-vista-medication-adapter` |
+| Phase 3 ICD coding system (ORQQPL piece 16) | `lakeraven-vista-icd-coding-system` |
+| Deployment documentation | `lakeraven-vista-deployment-guide` |
+| Compliance documentation | `lakeraven-vista-compliance-docs` |
+| Developer documentation | `lakeraven-vista-developer-docs` |
+| Metric: 80% CPRS RPC coverage | `lakeraven-vista-rpc-coverage-80` |
+| Metric: 95% test coverage | `lakeraven-vista-test-coverage-95` |
+| Conclusion: pilot deployment | `lakeraven-vista-pilot-deployment` (blocked, maintainer) |
+| Strategic: Oracle rebuttal case study | `lakeraven-vista-oracle-rebuttal-case-study` |
+| Reference: lakeraven-ehr issue #92 (IRIS) | `lakeraven-vista-iris-gateway-decision` |
+
+Adoption metrics (stars, contributors, deployment count) remain program-level
+maintainer concerns, deliberately not carded.
+
 ## References
 
 - `docs/inbox/VistA Integration Roadmap for Lakeraven EHR.md`
